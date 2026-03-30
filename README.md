@@ -9,6 +9,7 @@
 <li>  <a href="https://drive.google.com/file/d/1YIdnNYxp9xpOTst_zsUn9TRY2JhzIU7Z/view?usp=drive_link"> Подмена окружений (Map Remote):</a> перенаправление сетевых запросов из Prod-среды в QA-окружение для тестирования.</li> 
  </ul>
  
+ 
 <b>Mobile Testing</b>
 
 Также с помощью Charles Proxy настроил SSL Proxying, установил CA-сертификат, перехватил и динамически модифицировал запросы и ответы в мобильном приложении на эмуляторе Android Studio (Google Pixel Pro, Android 16.0 Baklava): 
